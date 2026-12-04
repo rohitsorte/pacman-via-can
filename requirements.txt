@@ -1,0 +1,5 @@
+pygame
+python-can
+psutil
+adafruit-blinka
+adafruit-circuitpython-ads1x15
